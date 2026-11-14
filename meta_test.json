@@ -1,0 +1,4538 @@
+{
+ "healthy/image (521).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 28.059836610442417,
+  "hum": 0.6742321530309275,
+  "violation": true
+ },
+ "rust/image (290).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 33.68352474561665,
+  "hum": 0.6571867497827211,
+  "violation": false
+ },
+ "rust/image (382).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 32.79238683339765,
+  "hum": 0.6151389012259083,
+  "violation": false
+ },
+ "rust/image (717).JPG": {
+  "cls": "rust",
+  "stage": "R1",
+  "temp_c": 25.15430330642263,
+  "hum": 0.6335275737141716,
+  "violation": false
+ },
+ "healthy/image (930).jpg": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.039289564249454,
+  "hum": 0.9074944026689666,
+  "violation": false
+ },
+ "rust/image (1096).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 26.600246559970444,
+  "hum": 0.8173687665325402,
+  "violation": true
+ },
+ "nclb/image (333).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 30.236561288023303,
+  "hum": 0.9331889765367316,
+  "violation": true
+ },
+ "healthy/image (965).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 33.77547171900792,
+  "hum": 0.6170905163846258,
+  "violation": false
+ },
+ "rust/image (146).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 30.292447360036686,
+  "hum": 0.7065077630336603,
+  "violation": false
+ },
+ "nclb/image (960).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 30.553561714598672,
+  "hum": 0.8422111182291829,
+  "violation": false
+ },
+ "healthy/image (36).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 27.43907713898144,
+  "hum": 0.6301976609744624,
+  "violation": false
+ },
+ "healthy/image (887).JPG": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 33.03795438787411,
+  "hum": 0.7769590299585564,
+  "violation": false
+ },
+ "nclb/image (219).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 30.33396951206423,
+  "hum": 0.8810038039228103,
+  "violation": false
+ },
+ "rust/image (75).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 28.822707833467195,
+  "hum": 0.9236445676171965,
+  "violation": true
+ },
+ "healthy/image (248).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 32.92484939439285,
+  "hum": 0.6897219277750778,
+  "violation": false
+ },
+ "rust/image (1005).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 33.89911771223061,
+  "hum": 0.8404549532305634,
+  "violation": false
+ },
+ "gls/image (975).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 31.485886760672134,
+  "hum": 0.7189931707315138,
+  "violation": true
+ },
+ "nclb/image (464).JPG": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 25.607200664922857,
+  "hum": 0.7390000353121678,
+  "violation": false
+ },
+ "nclb/image (823).JPG": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 25.966719962001577,
+  "hum": 0.751672529346274,
+  "violation": false
+ },
+ "healthy/image (947).jpg": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 31.604405028880578,
+  "hum": 0.915975604708221,
+  "violation": true
+ },
+ "gls/image (585).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 30.999171234420054,
+  "hum": 0.8471448883397104,
+  "violation": false
+ },
+ "gls/image (551).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 24.043024777835914,
+  "hum": 0.8252597325902471,
+  "violation": true
+ },
+ "rust/image (124).JPG": {
+  "cls": "rust",
+  "stage": "R1",
+  "temp_c": 27.368227683081077,
+  "hum": 0.6610866063316815,
+  "violation": false
+ },
+ "nclb/image (387).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 32.81916937045177,
+  "hum": 0.7072453132036757,
+  "violation": false
+ },
+ "nclb/image (217).JPG": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 31.856027456536406,
+  "hum": 0.8509394093193541,
+  "violation": false
+ },
+ "nclb/image (306).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 27.336720119019738,
+  "hum": 0.6982951518740286,
+  "violation": false
+ },
+ "healthy/image (909).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 28.473526497401757,
+  "hum": 0.6764645923208279,
+  "violation": false
+ },
+ "gls/image (75).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 30.818887770164174,
+  "hum": 0.7689007656190371,
+  "violation": true
+ },
+ "healthy/image (199).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 28.351687550187606,
+  "hum": 0.6723316622659307,
+  "violation": false
+ },
+ "healthy/image (1159).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 32.176654030596595,
+  "hum": 0.5753471920202916,
+  "violation": false
+ },
+ "rust/image (1032).JPG": {
+  "cls": "rust",
+  "stage": "R1",
+  "temp_c": 28.33466917426136,
+  "hum": 0.6356750505750012,
+  "violation": false
+ },
+ "rust/image (1162).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 28.006788562580915,
+  "hum": 0.740260842700608,
+  "violation": false
+ },
+ "rust/image (292).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 32.55937360049133,
+  "hum": 0.5821121307983781,
+  "violation": true
+ },
+ "rust/image (575).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 32.739745748494244,
+  "hum": 0.8812172646912434,
+  "violation": true
+ },
+ "healthy/image (469).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 31.60107420859437,
+  "hum": 0.8434086351103987,
+  "violation": false
+ },
+ "gls/image (698).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 27.359194909378616,
+  "hum": 0.6919174428957529,
+  "violation": true
+ },
+ "nclb/image (721).jpg": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 26.55329092523357,
+  "hum": 0.800797935976204,
+  "violation": false
+ },
+ "healthy/image (471).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 30.202994283299944,
+  "hum": 0.9115680592792863,
+  "violation": false
+ },
+ "rust/image (303).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 28.037957195809213,
+  "hum": 0.6298448364939444,
+  "violation": false
+ },
+ "gls/image (824).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.373345906278868,
+  "hum": 0.5962084774703751,
+  "violation": true
+ },
+ "gls/image (944).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 24.80341196388981,
+  "hum": 0.6187182773653342,
+  "violation": true
+ },
+ "healthy/image (906).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 25.864459129782333,
+  "hum": 0.7714626969192226,
+  "violation": false
+ },
+ "gls/image (722).jpg": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 24.598152276205216,
+  "hum": 0.8527795395168261,
+  "violation": false
+ },
+ "healthy/image (331).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 31.687733421411753,
+  "hum": 0.7695011510901084,
+  "violation": false
+ },
+ "gls/image (879).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 31.62107783638641,
+  "hum": 0.8042704101889162,
+  "violation": false
+ },
+ "rust/image (990).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 28.182022664687004,
+  "hum": 0.7136561327077495,
+  "violation": false
+ },
+ "healthy/image (1036).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 26.483460672275765,
+  "hum": 0.7765413513525214,
+  "violation": false
+ },
+ "rust/image (497).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 30.687567181508097,
+  "hum": 0.7043411049376527,
+  "violation": false
+ },
+ "rust/image (1115).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 26.913654783404898,
+  "hum": 0.7217526079682185,
+  "violation": false
+ },
+ "nclb/image (353).JPG": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 26.174767316452005,
+  "hum": 0.7290839217011549,
+  "violation": false
+ },
+ "nclb/image (120).JPG": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 24.304312916028508,
+  "hum": 0.7660322273153377,
+  "violation": false
+ },
+ "gls/image (728).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 28.91322376168329,
+  "hum": 0.8683019147147233,
+  "violation": false
+ },
+ "gls/image (227).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 24.847265898035893,
+  "hum": 0.7853043886532682,
+  "violation": true
+ },
+ "healthy/image (16).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 28.126551897470502,
+  "hum": 0.6255874425450254,
+  "violation": true
+ },
+ "healthy/image (131).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 28.400774737429217,
+  "hum": 0.82240678665079,
+  "violation": false
+ },
+ "healthy/image (33).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 27.184881110627526,
+  "hum": 0.6677522876892085,
+  "violation": false
+ },
+ "gls/image (694).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 33.3108596189816,
+  "hum": 0.9272577229566062,
+  "violation": false
+ },
+ "healthy/image (369).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 30.374120605231713,
+  "hum": 0.6620553550525626,
+  "violation": false
+ },
+ "gls/image (679).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.27907253816608,
+  "hum": 0.9366776976411748,
+  "violation": false
+ },
+ "gls/image (570).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 27.950191108191138,
+  "hum": 0.643596777092725,
+  "violation": false
+ },
+ "nclb/image (355).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 26.961988362459074,
+  "hum": 0.5531590253278613,
+  "violation": false
+ },
+ "nclb/image (985).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 27.226407638805387,
+  "hum": 0.8552290076255449,
+  "violation": true
+ },
+ "nclb/image (235).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 26.102298881253883,
+  "hum": 0.8694444984569207,
+  "violation": false
+ },
+ "healthy/image (575).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 33.056545598168086,
+  "hum": 0.673116803046226,
+  "violation": false
+ },
+ "healthy/image (472).jpg": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 31.651019404145543,
+  "hum": 0.8954878079632342,
+  "violation": false
+ },
+ "gls/image (616).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.400238247846353,
+  "hum": 0.5941661833130089,
+  "violation": false
+ },
+ "gls/image (269).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 28.709512989486765,
+  "hum": 0.5863739284307915,
+  "violation": false
+ },
+ "healthy/image (413).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 24.98927820392871,
+  "hum": 0.5815758702812819,
+  "violation": false
+ },
+ "healthy/image (765).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 28.463113549047343,
+  "hum": 0.8122901890932523,
+  "violation": false
+ },
+ "nclb/image (292).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 27.277600375557114,
+  "hum": 0.8133586637260279,
+  "violation": true
+ },
+ "rust/image (977).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.266228386462103,
+  "hum": 0.751470754815071,
+  "violation": false
+ },
+ "nclb/image (860).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 26.61239324543597,
+  "hum": 0.6943327524473007,
+  "violation": false
+ },
+ "rust/image (1025).JPG": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 28.009359664317607,
+  "hum": 0.7166053474703551,
+  "violation": false
+ },
+ "nclb/image (480).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 30.926967456366793,
+  "hum": 0.8674328047327873,
+  "violation": true
+ },
+ "healthy/image (511).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 25.401552715175665,
+  "hum": 0.8742819535366498,
+  "violation": false
+ },
+ "nclb/image (325).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 33.3078192775832,
+  "hum": 0.7702606910641611,
+  "violation": false
+ },
+ "rust/image (1134).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 28.190880073810387,
+  "hum": 0.9267853954354158,
+  "violation": false
+ },
+ "gls/image (659).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.543830741099175,
+  "hum": 0.6328102402706237,
+  "violation": false
+ },
+ "rust/image (997).JPG": {
+  "cls": "rust",
+  "stage": "R1",
+  "temp_c": 26.02100940153196,
+  "hum": 0.9050442109819217,
+  "violation": false
+ },
+ "healthy/image (430).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 24.797619669479896,
+  "hum": 0.9157310497149251,
+  "violation": false
+ },
+ "healthy/image (257).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 24.030462027484088,
+  "hum": 0.5573138164281133,
+  "violation": false
+ },
+ "healthy/image (68).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 32.394953742512584,
+  "hum": 0.8224327847735922,
+  "violation": false
+ },
+ "nclb/image (716).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 32.27725523364565,
+  "hum": 0.6461034983956299,
+  "violation": false
+ },
+ "rust/image (1130).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 25.440213957487344,
+  "hum": 0.7615257963801358,
+  "violation": false
+ },
+ "gls/image (836).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 28.80011628975037,
+  "hum": 0.7076115120735416,
+  "violation": true
+ },
+ "healthy/image (942).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 24.814055255882792,
+  "hum": 0.7701942413113352,
+  "violation": false
+ },
+ "rust/image (1037).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 32.469995727274004,
+  "hum": 0.6962732813548018,
+  "violation": false
+ },
+ "healthy/image (840).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 24.680938187708534,
+  "hum": 0.8835999843713616,
+  "violation": false
+ },
+ "rust/image (641).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 27.474298097713923,
+  "hum": 0.8495247207536911,
+  "violation": true
+ },
+ "gls/image (80).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 24.19009935602697,
+  "hum": 0.6287560575560138,
+  "violation": false
+ },
+ "rust/image (890).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 27.696176485413293,
+  "hum": 0.6422690163957031,
+  "violation": false
+ },
+ "rust/image (1166).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 24.560938330300665,
+  "hum": 0.6528280192188993,
+  "violation": true
+ },
+ "nclb/image (31).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 30.029855281647073,
+  "hum": 0.6756539096392176,
+  "violation": false
+ },
+ "gls/image (258).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 32.0172195178711,
+  "hum": 0.8483743135687125,
+  "violation": false
+ },
+ "healthy/image (711).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 27.717957537061533,
+  "hum": 0.814654347276206,
+  "violation": false
+ },
+ "healthy/image (436).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 27.995821810391256,
+  "hum": 0.8340765579204417,
+  "violation": false
+ },
+ "nclb/image (250).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 24.72798819141766,
+  "hum": 0.8210694930842162,
+  "violation": false
+ },
+ "nclb/image (650).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 33.49830931137313,
+  "hum": 0.6718846413210802,
+  "violation": true
+ },
+ "healthy/image (498).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 33.46838726192205,
+  "hum": 0.6488079352465707,
+  "violation": true
+ },
+ "gls/image (448).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 33.59224729023309,
+  "hum": 0.7320942953151857,
+  "violation": false
+ },
+ "rust/image (212).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 27.970194523219146,
+  "hum": 0.8011614322988705,
+  "violation": true
+ },
+ "gls/image (856).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 26.001033138374314,
+  "hum": 0.9303247373030732,
+  "violation": true
+ },
+ "nclb/image (396).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 24.11288661472448,
+  "hum": 0.6540053118611587,
+  "violation": true
+ },
+ "healthy/image (6).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 32.336272179572816,
+  "hum": 0.6946392089230119,
+  "violation": false
+ },
+ "healthy/image (372).jpg": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 24.009374239366263,
+  "hum": 0.8893685418674793,
+  "violation": false
+ },
+ "gls/image (753).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 31.75166342802032,
+  "hum": 0.7444709173955336,
+  "violation": false
+ },
+ "healthy/image (1115).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 26.6228122017614,
+  "hum": 0.5674094328268251,
+  "violation": false
+ },
+ "gls/image (408).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 24.384938862665045,
+  "hum": 0.859131294611674,
+  "violation": false
+ },
+ "healthy/image (976).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 27.24718886384611,
+  "hum": 0.7207656006942245,
+  "violation": true
+ },
+ "gls/image (595).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 24.252972064495516,
+  "hum": 0.6695831056871684,
+  "violation": true
+ },
+ "rust/image (299).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 27.310962445640378,
+  "hum": 0.7175736661669289,
+  "violation": true
+ },
+ "healthy/image (525).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 25.301451548530956,
+  "hum": 0.6149480415385182,
+  "violation": false
+ },
+ "rust/image (30).JPG": {
+  "cls": "rust",
+  "stage": "R1",
+  "temp_c": 32.91705311665893,
+  "hum": 0.8071241017154869,
+  "violation": false
+ },
+ "nclb/image (916).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 32.53538746941431,
+  "hum": 0.7784464407488636,
+  "violation": false
+ },
+ "healthy/image (361).jpg": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 24.89019454181631,
+  "hum": 0.8406351624868669,
+  "violation": false
+ },
+ "rust/image (1071).JPG": {
+  "cls": "rust",
+  "stage": "R1",
+  "temp_c": 24.980650098213918,
+  "hum": 0.8218175421136427,
+  "violation": false
+ },
+ "healthy/image (74).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 30.197150985542887,
+  "hum": 0.6709354781409994,
+  "violation": false
+ },
+ "gls/image (500).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 28.32332669015546,
+  "hum": 0.7534637374091167,
+  "violation": true
+ },
+ "gls/image (358).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 24.02608160532447,
+  "hum": 0.8048416293155889,
+  "violation": false
+ },
+ "rust/image (959).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 25.301584278290495,
+  "hum": 0.706953186331726,
+  "violation": false
+ },
+ "healthy/image (823).jpg": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 24.072320573009865,
+  "hum": 0.6638334333086492,
+  "violation": false
+ },
+ "healthy/image (326).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 31.277573952629474,
+  "hum": 0.6785685899858593,
+  "violation": false
+ },
+ "nclb/image (849).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 32.739123673769384,
+  "hum": 0.6490975194731858,
+  "violation": true
+ },
+ "rust/image (200).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 25.611610291642943,
+  "hum": 0.9295090322013018,
+  "violation": false
+ },
+ "nclb/image (814).jpg": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 24.598367838437557,
+  "hum": 0.687527953760324,
+  "violation": false
+ },
+ "rust/image (106).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 31.96391935335312,
+  "hum": 0.7755308432539516,
+  "violation": false
+ },
+ "healthy/image (80).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 25.362774365486803,
+  "hum": 0.6614486297014559,
+  "violation": true
+ },
+ "nclb/image (539).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 24.379494204946784,
+  "hum": 0.8126202607984503,
+  "violation": false
+ },
+ "rust/image (103).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 27.44407048599581,
+  "hum": 0.7887842822162214,
+  "violation": false
+ },
+ "nclb/image (137).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 31.39839164823082,
+  "hum": 0.9441976503102338,
+  "violation": true
+ },
+ "gls/image (569).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 30.50933375802659,
+  "hum": 0.8415888024002302,
+  "violation": false
+ },
+ "healthy/image (226).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 27.880979143799628,
+  "hum": 0.8274886288372689,
+  "violation": false
+ },
+ "healthy/image (754).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 32.43288758991403,
+  "hum": 0.860750673023813,
+  "violation": true
+ },
+ "healthy/image (322).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 30.509723043754153,
+  "hum": 0.8624361774330318,
+  "violation": false
+ },
+ "nclb/image (271).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 30.12771791328355,
+  "hum": 0.8800854254597217,
+  "violation": true
+ },
+ "nclb/image (719).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 30.045716420926198,
+  "hum": 0.5641309778831791,
+  "violation": true
+ },
+ "nclb/image (471).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 26.448529424824322,
+  "hum": 0.6098888197185841,
+  "violation": false
+ },
+ "rust/image (1072).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 30.451526212721546,
+  "hum": 0.6605231282696574,
+  "violation": false
+ },
+ "healthy/image (1074).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 25.050033039061134,
+  "hum": 0.6874684325139069,
+  "violation": false
+ },
+ "healthy/image (332).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 24.64313899560645,
+  "hum": 0.5655462542143553,
+  "violation": false
+ },
+ "nclb/image (151).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 31.400716072111468,
+  "hum": 0.8375208314149292,
+  "violation": false
+ },
+ "rust/image (752).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.578371546569183,
+  "hum": 0.5515773963542445,
+  "violation": false
+ },
+ "rust/image (1008).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 30.780132862152207,
+  "hum": 0.5724483644202341,
+  "violation": false
+ },
+ "nclb/image (610).jpg": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 33.21058335198159,
+  "hum": 0.7471848275783242,
+  "violation": false
+ },
+ "gls/image (135).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 27.753512754679207,
+  "hum": 0.7527055758680931,
+  "violation": false
+ },
+ "gls/image (280).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 25.79607343007273,
+  "hum": 0.6003456560996935,
+  "violation": false
+ },
+ "rust/image (325).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 30.89341558805708,
+  "hum": 0.7624022668247,
+  "violation": false
+ },
+ "rust/image (698).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 27.81593788038001,
+  "hum": 0.6596083898167409,
+  "violation": false
+ },
+ "gls/image (368).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 25.675806246643443,
+  "hum": 0.8639843456482645,
+  "violation": true
+ },
+ "healthy/image (215).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 32.64020536442087,
+  "hum": 0.6180648032266329,
+  "violation": false
+ },
+ "gls/image (686).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 26.83669333422729,
+  "hum": 0.7105930710892698,
+  "violation": true
+ },
+ "healthy/image (776).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 27.893718569310366,
+  "hum": 0.768151710628763,
+  "violation": false
+ },
+ "rust/image (502).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 26.069572771963767,
+  "hum": 0.8656104486252514,
+  "violation": false
+ },
+ "gls/image (956).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 30.952125438375784,
+  "hum": 0.6579954949396634,
+  "violation": false
+ },
+ "nclb/image (588).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 31.570140027589684,
+  "hum": 0.6272132845798449,
+  "violation": false
+ },
+ "rust/image (1048).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 31.079676612107026,
+  "hum": 0.8162082583785426,
+  "violation": false
+ },
+ "nclb/image (859).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 31.685850967413632,
+  "hum": 0.8691701011833557,
+  "violation": true
+ },
+ "nclb/image (62).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 24.395335857318038,
+  "hum": 0.5911611896894544,
+  "violation": false
+ },
+ "rust/image (333).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 27.396174563742356,
+  "hum": 0.8509876473335277,
+  "violation": true
+ },
+ "healthy/image (563).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 31.793448643299048,
+  "hum": 0.8692321750477463,
+  "violation": false
+ },
+ "nclb/image (555).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 25.18667757373186,
+  "hum": 0.7883847163335282,
+  "violation": false
+ },
+ "healthy/image (532).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 25.261021444962438,
+  "hum": 0.8406540514415586,
+  "violation": false
+ },
+ "healthy/image (77).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 32.46421577151417,
+  "hum": 0.8137057228090625,
+  "violation": false
+ },
+ "nclb/image (291).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 28.42685449123725,
+  "hum": 0.892027972101598,
+  "violation": false
+ },
+ "rust/image (1181).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 32.97736103605062,
+  "hum": 0.7737963019476897,
+  "violation": false
+ },
+ "rust/image (1004).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 27.00130573984436,
+  "hum": 0.6042616632143001,
+  "violation": false
+ },
+ "rust/image (257).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 24.88835880993973,
+  "hum": 0.6620422123885703,
+  "violation": true
+ },
+ "gls/image (201).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 33.127717023150865,
+  "hum": 0.7699345848710681,
+  "violation": false
+ },
+ "healthy/image (301).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 33.15409793520846,
+  "hum": 0.9137873583717961,
+  "violation": false
+ },
+ "healthy/image (409).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 28.961082214004684,
+  "hum": 0.7845607822151732,
+  "violation": false
+ },
+ "nclb/image (559).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 28.744221162507138,
+  "hum": 0.6752954922013757,
+  "violation": true
+ },
+ "nclb/image (88).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 27.87899388700543,
+  "hum": 0.9085123085167688,
+  "violation": false
+ },
+ "nclb/image (945).jpg": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 31.600219863549526,
+  "hum": 0.8060209236814546,
+  "violation": false
+ },
+ "rust/image (503).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 28.37922660329641,
+  "hum": 0.8385358497545039,
+  "violation": false
+ },
+ "rust/image (1069).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 24.89314309473121,
+  "hum": 0.9301359388720345,
+  "violation": false
+ },
+ "healthy/image (164).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 24.45098478504061,
+  "hum": 0.7772003900792546,
+  "violation": false
+ },
+ "nclb/image (307).JPG": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 30.326437726009548,
+  "hum": 0.8092467220096753,
+  "violation": true
+ },
+ "healthy/image (832).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 32.777746877235074,
+  "hum": 0.6216190196590932,
+  "violation": false
+ },
+ "nclb/image (112).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 30.589453066098983,
+  "hum": 0.789631387581734,
+  "violation": true
+ },
+ "gls/image (67).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 28.046757265091223,
+  "hum": 0.7865909364281477,
+  "violation": true
+ },
+ "rust/image (1180).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 28.882612505666504,
+  "hum": 0.7063839231872898,
+  "violation": false
+ },
+ "rust/image (619).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 32.38991038662639,
+  "hum": 0.7688412263421368,
+  "violation": false
+ },
+ "nclb/image (782).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 33.528419850670694,
+  "hum": 0.9326993473816754,
+  "violation": true
+ },
+ "healthy/image (658).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 30.85568740923019,
+  "hum": 0.7049686118765438,
+  "violation": false
+ },
+ "rust/image (1056).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 26.979803049705588,
+  "hum": 0.577021372693068,
+  "violation": false
+ },
+ "gls/image (925).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 31.62485645603376,
+  "hum": 0.7114080569213268,
+  "violation": true
+ },
+ "healthy/image (953).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 26.747269834815505,
+  "hum": 0.8999019129356344,
+  "violation": false
+ },
+ "rust/image (1184).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 24.113291704779208,
+  "hum": 0.6717159313905464,
+  "violation": false
+ },
+ "healthy/image (316).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 27.45207085838561,
+  "hum": 0.6187986713464574,
+  "violation": true
+ },
+ "healthy/image (666).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 28.686716606697647,
+  "hum": 0.8037284796872814,
+  "violation": false
+ },
+ "nclb/image (51).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 31.998807438785136,
+  "hum": 0.6111846556683311,
+  "violation": false
+ },
+ "gls/image (758).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 27.88460951255212,
+  "hum": 0.5644242221985618,
+  "violation": true
+ },
+ "rust/image (1100).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 27.531939399057542,
+  "hum": 0.8507947552673445,
+  "violation": false
+ },
+ "nclb/image (448).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 30.479003308828876,
+  "hum": 0.6455563800937866,
+  "violation": false
+ },
+ "nclb/image (767).jpg": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 31.277746558147143,
+  "hum": 0.6200159552387248,
+  "violation": true
+ },
+ "nclb/image (704).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 27.91946807407803,
+  "hum": 0.687791081396575,
+  "violation": false
+ },
+ "healthy/image (446).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 25.19461356396162,
+  "hum": 0.7127281813800203,
+  "violation": false
+ },
+ "healthy/image (425).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 25.17312661454073,
+  "hum": 0.6974141870485954,
+  "violation": false
+ },
+ "nclb/image (590).JPG": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 27.103221918301685,
+  "hum": 0.7122425998326093,
+  "violation": false
+ },
+ "nclb/image (56).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 32.141389193669646,
+  "hum": 0.6377824935078186,
+  "violation": false
+ },
+ "rust/image (993).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 27.736835351331507,
+  "hum": 0.7141115953656736,
+  "violation": false
+ },
+ "gls/image (691).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 31.377956890569585,
+  "hum": 0.7261204592587154,
+  "violation": false
+ },
+ "healthy/image (739).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 27.743657388551696,
+  "hum": 0.9351229710246854,
+  "violation": false
+ },
+ "healthy/image (979).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 32.442060906321586,
+  "hum": 0.6625014456766316,
+  "violation": false
+ },
+ "rust/image (473).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 33.846163481968794,
+  "hum": 0.8738119827236088,
+  "violation": false
+ },
+ "healthy/image (1079).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 30.07123685987868,
+  "hum": 0.7249046302952425,
+  "violation": false
+ },
+ "rust/image (841).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 24.691626694358796,
+  "hum": 0.5968742091338394,
+  "violation": false
+ },
+ "gls/image (168).jpg": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.929632669167695,
+  "hum": 0.8281504222653856,
+  "violation": false
+ },
+ "gls/image (923).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 32.89315334326081,
+  "hum": 0.7294515233846749,
+  "violation": false
+ },
+ "nclb/image (252).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 32.00458735973184,
+  "hum": 0.6818605889078724,
+  "violation": true
+ },
+ "rust/image (851).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 26.373708708535997,
+  "hum": 0.6988602041008575,
+  "violation": false
+ },
+ "rust/image (789).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 24.012196402026337,
+  "hum": 0.7973894793202971,
+  "violation": true
+ },
+ "nclb/image (255).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 31.500934566351688,
+  "hum": 0.8325395562939377,
+  "violation": false
+ },
+ "nclb/image (568).jpg": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 30.669641407348497,
+  "hum": 0.7521928748991012,
+  "violation": false
+ },
+ "healthy/image (629).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 33.6517112336323,
+  "hum": 0.7637386561156203,
+  "violation": false
+ },
+ "healthy/image (470).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 33.30974865515184,
+  "hum": 0.5726147608688315,
+  "violation": false
+ },
+ "rust/image (1010).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 30.312703732178797,
+  "hum": 0.5626600722859496,
+  "violation": true
+ },
+ "healthy/image (755).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 27.125550322342352,
+  "hum": 0.7629971237647332,
+  "violation": false
+ },
+ "gls/image (874).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 27.193451906932268,
+  "hum": 0.8806319178960413,
+  "violation": false
+ },
+ "rust/image (93).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 25.404890259148676,
+  "hum": 0.9407046951265888,
+  "violation": false
+ },
+ "nclb/image (622).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 31.54630638110926,
+  "hum": 0.9028198206014815,
+  "violation": false
+ },
+ "rust/image (1157).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 31.461723067599653,
+  "hum": 0.721277880206731,
+  "violation": true
+ },
+ "gls/image (657).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 28.180597673544106,
+  "hum": 0.7356358550762057,
+  "violation": false
+ },
+ "gls/image (423).jpg": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 28.368293659909455,
+  "hum": 0.6484227921947302,
+  "violation": false
+ },
+ "gls/image (575).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 24.148586066782165,
+  "hum": 0.5535520773065796,
+  "violation": false
+ },
+ "gls/image (365).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 32.19123294844327,
+  "hum": 0.828402992884008,
+  "violation": false
+ },
+ "gls/image (964).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 31.794965596582728,
+  "hum": 0.8236607747943359,
+  "violation": false
+ },
+ "nclb/image (623).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 33.89686611873732,
+  "hum": 0.887816599863879,
+  "violation": false
+ },
+ "gls/image (673).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 25.959627536230656,
+  "hum": 0.8344441504797995,
+  "violation": false
+ },
+ "gls/image (394).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 33.971320259628115,
+  "hum": 0.9134477479018556,
+  "violation": true
+ },
+ "nclb/image (696).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 27.614149578876976,
+  "hum": 0.7596035578475128,
+  "violation": true
+ },
+ "rust/image (877).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 24.11611277578521,
+  "hum": 0.5816528118802597,
+  "violation": false
+ },
+ "gls/image (798).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 33.6704545305294,
+  "hum": 0.7093094332573558,
+  "violation": false
+ },
+ "rust/image (243).JPG": {
+  "cls": "rust",
+  "stage": "R1",
+  "temp_c": 25.44426460155787,
+  "hum": 0.9102580732249981,
+  "violation": false
+ },
+ "rust/image (449).JPG": {
+  "cls": "rust",
+  "stage": "R1",
+  "temp_c": 25.802421475150208,
+  "hum": 0.5677628014511268,
+  "violation": false
+ },
+ "nclb/image (646).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 31.459345161642425,
+  "hum": 0.7929331822977376,
+  "violation": true
+ },
+ "gls/image (661).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 30.2621105350592,
+  "hum": 0.6559234949269336,
+  "violation": false
+ },
+ "nclb/image (201).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 25.964934523754692,
+  "hum": 0.5856781674989776,
+  "violation": true
+ },
+ "nclb/image (215).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 28.598200363131447,
+  "hum": 0.8646782795447,
+  "violation": false
+ },
+ "gls/image (607).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 27.18271751692769,
+  "hum": 0.9479690922613995,
+  "violation": false
+ },
+ "rust/image (524).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 33.33935870457425,
+  "hum": 0.8928042678089047,
+  "violation": false
+ },
+ "healthy/image (1097).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 27.938779618103,
+  "hum": 0.6280321596484719,
+  "violation": false
+ },
+ "nclb/image (461).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 25.793225761817308,
+  "hum": 0.7884694602647901,
+  "violation": true
+ },
+ "gls/image (725).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 30.864953197211488,
+  "hum": 0.6786751635437339,
+  "violation": false
+ },
+ "gls/image (668).jpg": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 27.38437116836405,
+  "hum": 0.8465267744096395,
+  "violation": false
+ },
+ "nclb/image (778).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 27.440739007704778,
+  "hum": 0.5622020306762557,
+  "violation": true
+ },
+ "gls/image (156).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 31.86684502362591,
+  "hum": 0.694246996154726,
+  "violation": true
+ },
+ "rust/image (63).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 30.09824557964053,
+  "hum": 0.5872308645410251,
+  "violation": false
+ },
+ "nclb/image (764).JPG": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 33.27988106254292,
+  "hum": 0.7606550039748801,
+  "violation": false
+ },
+ "rust/image (477).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 26.707552801625027,
+  "hum": 0.6026055707022505,
+  "violation": false
+ },
+ "healthy/image (962).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 30.89008944396243,
+  "hum": 0.7899810050449368,
+  "violation": false
+ },
+ "rust/image (1091).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 32.22655669152715,
+  "hum": 0.9380463143130229,
+  "violation": false
+ },
+ "gls/image (142).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 32.08078173453407,
+  "hum": 0.7421480062576462,
+  "violation": true
+ },
+ "healthy/image (344).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 27.645353607065204,
+  "hum": 0.630607831975498,
+  "violation": false
+ },
+ "nclb/image (452).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 28.055873455145687,
+  "hum": 0.7026120682162575,
+  "violation": true
+ },
+ "rust/image (319).JPG": {
+  "cls": "rust",
+  "stage": "R1",
+  "temp_c": 31.990667309367872,
+  "hum": 0.7398102379210187,
+  "violation": false
+ },
+ "gls/image (782).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 28.228156841598107,
+  "hum": 0.6121100950192054,
+  "violation": false
+ },
+ "gls/image (571).jpg": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 28.256106540346856,
+  "hum": 0.7936800639704433,
+  "violation": false
+ },
+ "nclb/image (673).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 28.360838561304647,
+  "hum": 0.6894959793410926,
+  "violation": true
+ },
+ "healthy/image (217).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 25.285985904622933,
+  "hum": 0.7940835226657634,
+  "violation": false
+ },
+ "rust/image (1074).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 32.59826911632887,
+  "hum": 0.5874571218188088,
+  "violation": true
+ },
+ "healthy/image (820).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 26.936535893382185,
+  "hum": 0.5603449610093993,
+  "violation": true
+ },
+ "gls/image (558).jpg": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 26.479956770676218,
+  "hum": 0.8001004030751369,
+  "violation": true
+ },
+ "nclb/image (150).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 31.74171576798457,
+  "hum": 0.9275916485145452,
+  "violation": false
+ },
+ "gls/image (529).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 32.703356048141,
+  "hum": 0.5699374176138166,
+  "violation": false
+ },
+ "rust/image (598).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 31.80606824091733,
+  "hum": 0.6971012402379096,
+  "violation": false
+ },
+ "rust/image (514).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 31.3823278100471,
+  "hum": 0.6900499833172742,
+  "violation": false
+ },
+ "nclb/image (305).jpg": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 26.350087612553153,
+  "hum": 0.9157704622530536,
+  "violation": false
+ },
+ "rust/image (554).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 24.537716504374696,
+  "hum": 0.6420611581103761,
+  "violation": false
+ },
+ "nclb/image (576).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 33.46331715012997,
+  "hum": 0.8214582408786205,
+  "violation": false
+ },
+ "healthy/image (944).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 26.45614775618345,
+  "hum": 0.7089082473156267,
+  "violation": true
+ },
+ "gls/image (762).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 30.650132752867624,
+  "hum": 0.67124654135868,
+  "violation": false
+ },
+ "rust/image (451).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 32.70839487609927,
+  "hum": 0.5599073285624981,
+  "violation": true
+ },
+ "rust/image (665).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 28.987715741110435,
+  "hum": 0.7450361911312372,
+  "violation": false
+ },
+ "rust/image (939).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 27.866993811187193,
+  "hum": 0.5644758310482301,
+  "violation": false
+ },
+ "healthy/image (358).jpg": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 31.603705530625945,
+  "hum": 0.9435287364515499,
+  "violation": false
+ },
+ "gls/image (445).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 28.92522937842609,
+  "hum": 0.8484194502682407,
+  "violation": true
+ },
+ "gls/image (264).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 27.295458364854923,
+  "hum": 0.7356264119607634,
+  "violation": false
+ },
+ "rust/image (432).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 32.08071223733742,
+  "hum": 0.6533973895605723,
+  "violation": false
+ },
+ "gls/image (373).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 32.261580395880166,
+  "hum": 0.648113476324842,
+  "violation": false
+ },
+ "gls/image (969).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 31.996112567129554,
+  "hum": 0.6150105012086323,
+  "violation": false
+ },
+ "healthy/image (273).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 25.761396148133755,
+  "hum": 0.5616786420370324,
+  "violation": true
+ },
+ "healthy/image (1072).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 27.129169576531922,
+  "hum": 0.716562061936519,
+  "violation": false
+ },
+ "gls/image (214).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 28.727372878708337,
+  "hum": 0.7023238822608081,
+  "violation": false
+ },
+ "healthy/image (699).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 30.43677898909095,
+  "hum": 0.5525447889335544,
+  "violation": false
+ },
+ "nclb/image (416).JPG": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 28.96408876376784,
+  "hum": 0.8636789017371702,
+  "violation": false
+ },
+ "gls/image (44).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 33.910837823652486,
+  "hum": 0.6811253772007804,
+  "violation": false
+ },
+ "nclb/image (564).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 24.245245935372257,
+  "hum": 0.8803078919630236,
+  "violation": false
+ },
+ "rust/image (1046).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 27.875348890449587,
+  "hum": 0.8626705964829333,
+  "violation": false
+ },
+ "rust/image (371).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 33.1706697369377,
+  "hum": 0.7888632347619202,
+  "violation": true
+ },
+ "nclb/image (638).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 24.579814500834164,
+  "hum": 0.6720492252376433,
+  "violation": true
+ },
+ "gls/image (354).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 27.938725815515774,
+  "hum": 0.9344081634337681,
+  "violation": false
+ },
+ "nclb/image (887).JPG": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 31.97454563425699,
+  "hum": 0.5615843720325194,
+  "violation": false
+ },
+ "gls/image (650).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 32.37522482610179,
+  "hum": 0.7383381974396697,
+  "violation": false
+ },
+ "rust/image (408).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 32.49631186611737,
+  "hum": 0.8814462708468,
+  "violation": false
+ },
+ "nclb/image (857).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 32.81969459874808,
+  "hum": 0.8611762395034122,
+  "violation": false
+ },
+ "rust/image (364).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 25.046656094485144,
+  "hum": 0.7657067844977663,
+  "violation": true
+ },
+ "healthy/image (559).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 31.719532360886223,
+  "hum": 0.9439291775602743,
+  "violation": false
+ },
+ "gls/image (618).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 32.82240795784654,
+  "hum": 0.8900736508163567,
+  "violation": false
+ },
+ "nclb/image (882).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 26.34869111005221,
+  "hum": 0.8911563538698573,
+  "violation": false
+ },
+ "gls/image (990).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 28.362424515772865,
+  "hum": 0.5757540550316051,
+  "violation": false
+ },
+ "rust/image (618).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 27.106742203354656,
+  "hum": 0.7903504241913961,
+  "violation": false
+ },
+ "healthy/image (390).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 33.424132088823754,
+  "hum": 0.5685614243316647,
+  "violation": false
+ },
+ "gls/image (951).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 28.74872571364756,
+  "hum": 0.946760216190369,
+  "violation": false
+ },
+ "rust/image (384).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 24.887147731905053,
+  "hum": 0.7451777947316336,
+  "violation": false
+ },
+ "rust/image (496).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 26.802686166332524,
+  "hum": 0.7118023596667021,
+  "violation": true
+ },
+ "healthy/image (648).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 31.62096270726652,
+  "hum": 0.8964766433560436,
+  "violation": false
+ },
+ "rust/image (444).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 30.639628798904702,
+  "hum": 0.7069233962830018,
+  "violation": true
+ },
+ "healthy/image (448).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 33.73616476797309,
+  "hum": 0.8109168178523503,
+  "violation": false
+ },
+ "rust/image (535).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 25.842029642859714,
+  "hum": 0.6479482578212884,
+  "violation": false
+ },
+ "rust/image (785).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 24.066860665602707,
+  "hum": 0.736159064041702,
+  "violation": false
+ },
+ "nclb/image (121).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 25.7127735220822,
+  "hum": 0.8069746352660176,
+  "violation": true
+ },
+ "rust/image (623).JPG": {
+  "cls": "rust",
+  "stage": "R1",
+  "temp_c": 32.240852283938835,
+  "hum": 0.6516110904612756,
+  "violation": false
+ },
+ "nclb/image (609).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 33.764930227042974,
+  "hum": 0.9047669905629167,
+  "violation": true
+ },
+ "healthy/image (230).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 33.10665155569977,
+  "hum": 0.5882016522928779,
+  "violation": false
+ },
+ "nclb/image (370).JPG": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 30.54256707470345,
+  "hum": 0.8212764871614455,
+  "violation": false
+ },
+ "rust/image (738).JPG": {
+  "cls": "rust",
+  "stage": "R1",
+  "temp_c": 26.65069800865222,
+  "hum": 0.7582119136551684,
+  "violation": false
+ },
+ "healthy/image (27).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 32.40467001579239,
+  "hum": 0.7995458569421666,
+  "violation": true
+ },
+ "gls/image (771).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 31.51375732755127,
+  "hum": 0.795140511824171,
+  "violation": true
+ },
+ "nclb/image (627).JPG": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 26.103661417984405,
+  "hum": 0.7693031124587875,
+  "violation": false
+ },
+ "gls/image (706).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 25.560226416501596,
+  "hum": 0.5715301609766447,
+  "violation": false
+ },
+ "healthy/image (636).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 25.00115911261193,
+  "hum": 0.8021018656636543,
+  "violation": true
+ },
+ "healthy/image (58).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 25.998165383702595,
+  "hum": 0.8833973234802535,
+  "violation": false
+ },
+ "rust/image (181).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 33.10677629342674,
+  "hum": 0.7527995272007049,
+  "violation": false
+ },
+ "rust/image (599).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 32.90753862604671,
+  "hum": 0.8244262518585077,
+  "violation": false
+ },
+ "gls/image (864).jpg": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 27.243542433558765,
+  "hum": 0.7923118849815575,
+  "violation": false
+ },
+ "nclb/image (783).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 31.11727512137895,
+  "hum": 0.7287896009305765,
+  "violation": false
+ },
+ "healthy/image (60).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 27.815164667356957,
+  "hum": 0.6550270849871608,
+  "violation": false
+ },
+ "rust/image (73).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 28.082985234455812,
+  "hum": 0.8560199902331813,
+  "violation": false
+ },
+ "rust/image (620).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 24.42089271240245,
+  "hum": 0.8288766285496412,
+  "violation": true
+ },
+ "rust/image (376).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 26.868253249372692,
+  "hum": 0.6369265247937571,
+  "violation": true
+ },
+ "gls/image (129).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 31.34223078949944,
+  "hum": 0.6188248753668671,
+  "violation": true
+ },
+ "gls/image (414).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 26.09438004805479,
+  "hum": 0.7464963586042291,
+  "violation": true
+ },
+ "rust/image (221).JPG": {
+  "cls": "rust",
+  "stage": "R1",
+  "temp_c": 26.57313163106822,
+  "hum": 0.9046728423673872,
+  "violation": false
+ },
+ "healthy/image (35).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 25.19861015612722,
+  "hum": 0.5551703820915401,
+  "violation": false
+ },
+ "gls/image (425).jpg": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 26.764250563052002,
+  "hum": 0.6344707680051381,
+  "violation": false
+ },
+ "rust/image (806).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 27.34769641305635,
+  "hum": 0.7760130149634211,
+  "violation": false
+ },
+ "gls/image (785).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 27.3397604571139,
+  "hum": 0.8159034676092873,
+  "violation": false
+ },
+ "healthy/image (114).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 26.62582372458282,
+  "hum": 0.7355686578575388,
+  "violation": false
+ },
+ "healthy/image (821).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 26.449902811502717,
+  "hum": 0.6006645415644167,
+  "violation": true
+ },
+ "healthy/image (373).jpg": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 27.229992852889826,
+  "hum": 0.6868993703894014,
+  "violation": false
+ },
+ "rust/image (740).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 33.84766102546008,
+  "hum": 0.894080545147489,
+  "violation": true
+ },
+ "rust/image (1034).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 26.008265732792573,
+  "hum": 0.8447301054785693,
+  "violation": false
+ },
+ "rust/image (1149).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 24.275613069610774,
+  "hum": 0.5637142936213901,
+  "violation": false
+ },
+ "rust/image (1098).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 25.016396113444532,
+  "hum": 0.7917216654200769,
+  "violation": false
+ },
+ "rust/image (416).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 31.762432896758114,
+  "hum": 0.8254668333797421,
+  "violation": false
+ },
+ "gls/image (552).jpg": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 26.481720450181786,
+  "hum": 0.6324614347624087,
+  "violation": false
+ },
+ "gls/image (68).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.85962713502243,
+  "hum": 0.7722304256811792,
+  "violation": true
+ },
+ "gls/image (136).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 33.01757167888475,
+  "hum": 0.7570988051847839,
+  "violation": true
+ },
+ "rust/image (348).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 28.741600299229365,
+  "hum": 0.8322065043750944,
+  "violation": false
+ },
+ "gls/image (933).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 32.843492701171435,
+  "hum": 0.6630425244008716,
+  "violation": false
+ },
+ "nclb/image (668).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 25.236954394559017,
+  "hum": 0.6891524799519272,
+  "violation": true
+ },
+ "healthy/image (136).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 25.252992682077167,
+  "hum": 0.8704108174523943,
+  "violation": false
+ },
+ "gls/image (709).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 24.687574347325818,
+  "hum": 0.6318283010825512,
+  "violation": false
+ },
+ "rust/image (747).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 32.34717703589501,
+  "hum": 0.9393532786873912,
+  "violation": true
+ },
+ "healthy/image (762).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 31.094906497849387,
+  "hum": 0.6129029835748089,
+  "violation": true
+ },
+ "nclb/image (751).JPG": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 25.178051172989075,
+  "hum": 0.6305252740155176,
+  "violation": false
+ },
+ "nclb/image (117).JPG": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 25.129257418906175,
+  "hum": 0.8181459458148969,
+  "violation": false
+ },
+ "gls/image (51).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 30.07747626412357,
+  "hum": 0.5829659162825388,
+  "violation": false
+ },
+ "nclb/image (930).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 26.736234994046818,
+  "hum": 0.8518904412061868,
+  "violation": true
+ },
+ "gls/image (60).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 32.877356261933315,
+  "hum": 0.936472479248943,
+  "violation": false
+ },
+ "healthy/image (220).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 27.19204975515833,
+  "hum": 0.8494365649858895,
+  "violation": false
+ },
+ "healthy/image (227).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 32.57236307670897,
+  "hum": 0.754402500584955,
+  "violation": false
+ },
+ "nclb/image (784).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 25.983362994625388,
+  "hum": 0.9287479006152933,
+  "violation": false
+ },
+ "rust/image (1102).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 26.951919251845695,
+  "hum": 0.5828471635158161,
+  "violation": false
+ },
+ "healthy/image (298).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 30.431972458596245,
+  "hum": 0.940780949757231,
+  "violation": true
+ },
+ "rust/image (238).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 32.76341832936265,
+  "hum": 0.8046113030731079,
+  "violation": false
+ },
+ "healthy/image (623).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 32.31738637753844,
+  "hum": 0.8002153398339806,
+  "violation": false
+ },
+ "rust/image (1033).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 24.930812336378395,
+  "hum": 0.8392242388298836,
+  "violation": false
+ },
+ "nclb/image (744).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 26.181296662006567,
+  "hum": 0.6501146372532295,
+  "violation": false
+ },
+ "healthy/image (452).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 24.87946283336092,
+  "hum": 0.9231927039591803,
+  "violation": false
+ },
+ "gls/image (205).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 31.220611723434374,
+  "hum": 0.6049946733675609,
+  "violation": false
+ },
+ "rust/image (894).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 27.13765929411636,
+  "hum": 0.5627134328573613,
+  "violation": false
+ },
+ "healthy/image (367).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 32.295002739811366,
+  "hum": 0.753584687328325,
+  "violation": false
+ },
+ "rust/image (1077).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 33.26344237246709,
+  "hum": 0.6549268708665111,
+  "violation": true
+ },
+ "nclb/image (196).JPG": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 28.811522667875835,
+  "hum": 0.7475246771519384,
+  "violation": false
+ },
+ "healthy/image (482).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 25.774286706738494,
+  "hum": 0.892974880659998,
+  "violation": true
+ },
+ "healthy/image (867).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 24.443059968774982,
+  "hum": 0.9444201426734636,
+  "violation": false
+ },
+ "rust/image (170).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 26.21106819258689,
+  "hum": 0.7595740871961014,
+  "violation": false
+ },
+ "gls/image (853).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 32.69788574082065,
+  "hum": 0.8294247786418063,
+  "violation": true
+ },
+ "nclb/image (187).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 24.738703462426088,
+  "hum": 0.91767437755664,
+  "violation": false
+ },
+ "healthy/image (874).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 24.515442983048775,
+  "hum": 0.608440283653169,
+  "violation": false
+ },
+ "healthy/image (285).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 31.45345633542704,
+  "hum": 0.8058330257688151,
+  "violation": false
+ },
+ "rust/image (786).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 27.375094304354764,
+  "hum": 0.6060694975976955,
+  "violation": false
+ },
+ "healthy/image (514).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 32.50143256173868,
+  "hum": 0.811289721990097,
+  "violation": false
+ },
+ "nclb/image (469).JPG": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 33.24306086792902,
+  "hum": 0.5802744061985029,
+  "violation": false
+ },
+ "gls/image (870).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 24.60205767939686,
+  "hum": 0.8117790865732919,
+  "violation": false
+ },
+ "rust/image (1146).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 24.260961012384673,
+  "hum": 0.7720331953921472,
+  "violation": true
+ },
+ "healthy/image (802).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 32.729526526441894,
+  "hum": 0.597982252524673,
+  "violation": false
+ },
+ "rust/image (996).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 24.317659672841412,
+  "hum": 0.6398123271726065,
+  "violation": true
+ },
+ "rust/image (1060).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 28.048441539041132,
+  "hum": 0.8916503031123104,
+  "violation": false
+ },
+ "nclb/image (123).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 27.866736763030758,
+  "hum": 0.6047942060044322,
+  "violation": true
+ },
+ "gls/image (208).jpg": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 24.48743174697327,
+  "hum": 0.9153002434507471,
+  "violation": false
+ },
+ "rust/image (1118).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 26.42364627333582,
+  "hum": 0.6225448191379642,
+  "violation": false
+ },
+ "nclb/image (822).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 32.9084946612686,
+  "hum": 0.7663774483417554,
+  "violation": false
+ },
+ "nclb/image (47).JPG": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 32.76144924781474,
+  "hum": 0.7068135604245401,
+  "violation": false
+ },
+ "gls/image (913).jpg": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 33.77513900638532,
+  "hum": 0.752719498746242,
+  "violation": false
+ },
+ "nclb/image (459).JPG": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 25.832030685852466,
+  "hum": 0.9272082738249798,
+  "violation": false
+ },
+ "rust/image (796).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 27.165478163724,
+  "hum": 0.6437673207769923,
+  "violation": true
+ },
+ "nclb/image (414).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 24.050854809978624,
+  "hum": 0.5784010043081534,
+  "violation": false
+ },
+ "healthy/image (13).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 27.622359165365136,
+  "hum": 0.6171793327697108,
+  "violation": true
+ },
+ "gls/image (158).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 27.715880403630983,
+  "hum": 0.8638860878300132,
+  "violation": false
+ },
+ "rust/image (914).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 25.123687202273757,
+  "hum": 0.6943559768623344,
+  "violation": true
+ },
+ "gls/image (901).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 27.945123669670362,
+  "hum": 0.9374778475378709,
+  "violation": false
+ },
+ "gls/image (193).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 31.286746669306215,
+  "hum": 0.8079206611337999,
+  "violation": false
+ },
+ "rust/image (168).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 28.043441897572492,
+  "hum": 0.79417734952965,
+  "violation": false
+ },
+ "healthy/image (993).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 32.89641633334425,
+  "hum": 0.6084126498719783,
+  "violation": true
+ },
+ "healthy/image (397).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 33.45396453504974,
+  "hum": 0.749123771094493,
+  "violation": false
+ },
+ "rust/image (1084).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 26.503308802877157,
+  "hum": 0.6300825212371686,
+  "violation": false
+ },
+ "gls/image (404).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 28.004776211093997,
+  "hum": 0.6152194137965318,
+  "violation": false
+ },
+ "healthy/image (674).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 28.284186324827125,
+  "hum": 0.8779070354475237,
+  "violation": false
+ },
+ "nclb/image (970).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 33.724677691894996,
+  "hum": 0.7083540463392248,
+  "violation": false
+ },
+ "healthy/image (161).jpg": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 33.03805977791525,
+  "hum": 0.655588886196809,
+  "violation": false
+ },
+ "nclb/image (652).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 32.96284480286484,
+  "hum": 0.9363157961766126,
+  "violation": false
+ },
+ "nclb/image (741).jpg": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 28.61902180032083,
+  "hum": 0.8983049621625238,
+  "violation": false
+ },
+ "gls/image (559).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 28.639482969071764,
+  "hum": 0.7637490028100746,
+  "violation": false
+ },
+ "healthy/image (958).jpg": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 24.54633626779094,
+  "hum": 0.7862536311300499,
+  "violation": false
+ },
+ "rust/image (712).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 26.03014780315266,
+  "hum": 0.7793245562857215,
+  "violation": false
+ },
+ "gls/image (644).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 33.831463585547,
+  "hum": 0.6659622828386838,
+  "violation": false
+ },
+ "healthy/image (159).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 33.427566165542856,
+  "hum": 0.8952829503198676,
+  "violation": false
+ },
+ "healthy/image (1152).jpg": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 30.608965211555205,
+  "hum": 0.7291608925031072,
+  "violation": false
+ },
+ "nclb/image (604).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 24.290198728528612,
+  "hum": 0.7698837329543464,
+  "violation": false
+ },
+ "rust/image (1012).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 31.859785934769008,
+  "hum": 0.7199028470782407,
+  "violation": false
+ },
+ "healthy/image (766).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 30.259230795641706,
+  "hum": 0.5961142301196285,
+  "violation": false
+ },
+ "healthy/image (1073).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 25.39893405838626,
+  "hum": 0.6728102157358257,
+  "violation": false
+ },
+ "rust/image (428).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 28.62071405093641,
+  "hum": 0.8659002148266604,
+  "violation": false
+ },
+ "nclb/image (560).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 28.06616457805288,
+  "hum": 0.7116920931731434,
+  "violation": false
+ },
+ "gls/image (39).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 24.008623221281596,
+  "hum": 0.7451176539670068,
+  "violation": false
+ },
+ "nclb/image (147).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 30.34493166547078,
+  "hum": 0.8884784170991099,
+  "violation": false
+ },
+ "gls/image (474).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 28.940960604985932,
+  "hum": 0.7428079066824943,
+  "violation": false
+ },
+ "healthy/image (576).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 32.423331817898855,
+  "hum": 0.8718791310590688,
+  "violation": false
+ },
+ "healthy/image (716).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 32.428712056347386,
+  "hum": 0.9259519283417221,
+  "violation": false
+ },
+ "rust/image (704).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 31.507018652916052,
+  "hum": 0.9473333205841158,
+  "violation": false
+ },
+ "rust/image (1099).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 32.359020955522425,
+  "hum": 0.5597067953686532,
+  "violation": false
+ },
+ "rust/image (198).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 32.488836722761874,
+  "hum": 0.8138049602765332,
+  "violation": true
+ },
+ "rust/image (1015).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 32.30479033768739,
+  "hum": 0.8073543012132955,
+  "violation": true
+ },
+ "healthy/image (234).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 27.963754141049236,
+  "hum": 0.8159203062059791,
+  "violation": false
+ },
+ "nclb/image (184).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 24.6662300410897,
+  "hum": 0.9326717765293933,
+  "violation": false
+ },
+ "healthy/image (937).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 25.6046358975398,
+  "hum": 0.5580737674428158,
+  "violation": false
+ },
+ "gls/image (647).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 27.74783331293066,
+  "hum": 0.7598399058034491,
+  "violation": false
+ },
+ "nclb/image (446).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 30.978749681019103,
+  "hum": 0.9030095024506117,
+  "violation": false
+ },
+ "healthy/image (701).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 25.45971753975716,
+  "hum": 0.7310559212169988,
+  "violation": false
+ },
+ "gls/image (364).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 25.250406786536004,
+  "hum": 0.8107841771990651,
+  "violation": true
+ },
+ "nclb/image (59).JPG": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 31.49570830340568,
+  "hum": 0.8477509204825167,
+  "violation": false
+ },
+ "rust/image (963).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 26.723016719526196,
+  "hum": 0.8610699119472056,
+  "violation": true
+ },
+ "gls/image (457).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 32.62995720118538,
+  "hum": 0.8273335471580515,
+  "violation": true
+ },
+ "healthy/image (790).jpg": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 24.905184388866285,
+  "hum": 0.7567086637724421,
+  "violation": false
+ },
+ "nclb/image (257).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 32.06771146237596,
+  "hum": 0.8053780097562384,
+  "violation": true
+ },
+ "nclb/image (262).JPG": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 31.502253641000564,
+  "hum": 0.6365355240542833,
+  "violation": false
+ },
+ "gls/image (107).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 30.483338503943187,
+  "hum": 0.5640621246108575,
+  "violation": false
+ },
+ "rust/image (538).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 30.766344939867267,
+  "hum": 0.7932834045227809,
+  "violation": false
+ },
+ "gls/image (407).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 30.232667565293198,
+  "hum": 0.7114635081196671,
+  "violation": false
+ },
+ "healthy/image (214).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 32.43016710648331,
+  "hum": 0.8253697062076061,
+  "violation": true
+ },
+ "nclb/image (543).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 33.47400064784697,
+  "hum": 0.8261152669323706,
+  "violation": true
+ },
+ "healthy/image (759).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 31.76306683480571,
+  "hum": 0.8571025973489925,
+  "violation": false
+ },
+ "rust/image (386).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 32.518415309186175,
+  "hum": 0.5721923520463592,
+  "violation": false
+ },
+ "healthy/image (963).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 24.872405053048638,
+  "hum": 0.5606687998585042,
+  "violation": false
+ },
+ "gls/image (997).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 33.53701346190151,
+  "hum": 0.8779048316871716,
+  "violation": false
+ },
+ "rust/image (360).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 26.668911596644495,
+  "hum": 0.7294984935500657,
+  "violation": false
+ },
+ "nclb/image (697).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 33.63808502522061,
+  "hum": 0.748470436913891,
+  "violation": false
+ },
+ "gls/image (390).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 26.575837435070586,
+  "hum": 0.8676618072456801,
+  "violation": true
+ },
+ "gls/image (178).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.553848704270166,
+  "hum": 0.8898211129032731,
+  "violation": true
+ },
+ "nclb/image (992).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 30.68158217294053,
+  "hum": 0.7384187408179022,
+  "violation": false
+ },
+ "nclb/image (722).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 26.97434307339701,
+  "hum": 0.6348535901692081,
+  "violation": false
+ },
+ "gls/image (303).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 32.55777581594507,
+  "hum": 0.6340276588237619,
+  "violation": false
+ },
+ "rust/image (558).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 25.94909824231045,
+  "hum": 0.7013888758967717,
+  "violation": false
+ },
+ "gls/image (703).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 31.01633831369822,
+  "hum": 0.8292765838477097,
+  "violation": false
+ },
+ "nclb/image (207).jpg": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 30.42307093504131,
+  "hum": 0.5880213512602837,
+  "violation": true
+ },
+ "rust/image (1104).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.063107393967744,
+  "hum": 0.757408402240834,
+  "violation": true
+ },
+ "healthy/image (130).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 32.00241689904035,
+  "hum": 0.573975110640152,
+  "violation": false
+ },
+ "nclb/image (672).JPG": {
+  "cls": "nclb",
+  "stage": "V7",
+  "temp_c": 24.290137770013033,
+  "hum": 0.7194120779575675,
+  "violation": false
+ },
+ "nclb/image (85).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 24.83085094267815,
+  "hum": 0.9199664071286713,
+  "violation": false
+ },
+ "gls/image (739).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 33.28314933825771,
+  "hum": 0.8126551251262353,
+  "violation": false
+ },
+ "rust/image (223).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 31.43071173350809,
+  "hum": 0.881361153270142,
+  "violation": false
+ },
+ "healthy/image (499).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 24.876426897621627,
+  "hum": 0.6913792158737323,
+  "violation": false
+ },
+ "healthy/image (890).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 32.585797550115714,
+  "hum": 0.6883484092942141,
+  "violation": false
+ },
+ "nclb/image (920).jpg": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 33.4639910940079,
+  "hum": 0.8493271723614266,
+  "violation": true
+ },
+ "nclb/image (955).JPG": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 33.660521796924264,
+  "hum": 0.7798953511896941,
+  "violation": false
+ },
+ "gls/image (505).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 24.052926730138907,
+  "hum": 0.9090648841736418,
+  "violation": true
+ },
+ "rust/image (681).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 27.27755480369147,
+  "hum": 0.8686774454043522,
+  "violation": false
+ },
+ "rust/image (1182).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 28.604819511679132,
+  "hum": 0.6401936745358199,
+  "violation": true
+ },
+ "nclb/image (848).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 26.506974002917346,
+  "hum": 0.789664468133948,
+  "violation": false
+ },
+ "gls/image (567).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 26.737140985000014,
+  "hum": 0.8650773790664785,
+  "violation": true
+ },
+ "rust/image (631).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 24.538381764628003,
+  "hum": 0.8036015907844747,
+  "violation": true
+ },
+ "nclb/image (290).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 25.263470639508522,
+  "hum": 0.6807338699695652,
+  "violation": false
+ },
+ "healthy/image (848).jpg": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 26.064359077825742,
+  "hum": 0.593183713997961,
+  "violation": false
+ },
+ "healthy/image (21).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 25.02338314579337,
+  "hum": 0.7636320043954119,
+  "violation": false
+ },
+ "rust/image (891).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 30.38284931061735,
+  "hum": 0.9386758841718206,
+  "violation": false
+ },
+ "gls/image (10).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 24.167825885232133,
+  "hum": 0.8676796882611995,
+  "violation": false
+ },
+ "healthy/image (653).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 32.72300839219116,
+  "hum": 0.7497407223473874,
+  "violation": true
+ },
+ "gls/image (984).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 33.51080908835528,
+  "hum": 0.6665519433201017,
+  "violation": false
+ },
+ "healthy/image (296).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 33.0698231083562,
+  "hum": 0.8324474681522128,
+  "violation": false
+ },
+ "gls/image (204).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 25.1466960979214,
+  "hum": 0.8645458382171234,
+  "violation": true
+ },
+ "rust/image (842).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 30.141816529631,
+  "hum": 0.8775790199404441,
+  "violation": false
+ },
+ "healthy/image (449).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 32.52697214485968,
+  "hum": 0.7695471744239251,
+  "violation": false
+ },
+ "nclb/image (527).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 28.071646779000645,
+  "hum": 0.7445885082546728,
+  "violation": false
+ },
+ "rust/image (1120).JPG": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 26.382971182953863,
+  "hum": 0.8478345085114922,
+  "violation": true
+ },
+ "healthy/image (515).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 25.6776858853643,
+  "hum": 0.733862097397614,
+  "violation": true
+ },
+ "gls/image (77).jpg": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 24.71546974889597,
+  "hum": 0.9405954282836115,
+  "violation": false
+ },
+ "healthy/image (846).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 31.49376527413463,
+  "hum": 0.798150539738727,
+  "violation": false
+ },
+ "nclb/image (749).JPG": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 32.13277601561664,
+  "hum": 0.8391087871853915,
+  "violation": false
+ },
+ "rust/image (670).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 25.68350323869647,
+  "hum": 0.8069661655148996,
+  "violation": false
+ },
+ "nclb/image (3).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 32.83794555488531,
+  "hum": 0.8861825388249944,
+  "violation": false
+ },
+ "gls/image (133).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 31.12418965754891,
+  "hum": 0.5547743261501318,
+  "violation": false
+ },
+ "rust/image (13).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 26.991920374763247,
+  "hum": 0.7930357799854182,
+  "violation": false
+ },
+ "rust/image (193).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 28.071214654841746,
+  "hum": 0.6858009479606503,
+  "violation": false
+ },
+ "nclb/image (493).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 31.166951839250586,
+  "hum": 0.6886783047105279,
+  "violation": false
+ },
+ "gls/image (274).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 31.423791450808373,
+  "hum": 0.7286988140978911,
+  "violation": false
+ },
+ "healthy/image (421).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 30.66138787263019,
+  "hum": 0.699364159271399,
+  "violation": true
+ },
+ "gls/image (273).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 27.556188807373353,
+  "hum": 0.6310780124333297,
+  "violation": false
+ },
+ "gls/image (591).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 31.215198087228277,
+  "hum": 0.6128545219435804,
+  "violation": false
+ },
+ "healthy/image (184).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 24.905356854526104,
+  "hum": 0.6775495773691875,
+  "violation": true
+ },
+ "rust/image (226).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 26.545913914309608,
+  "hum": 0.567571257429354,
+  "violation": false
+ },
+ "rust/image (899).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 24.51582496369514,
+  "hum": 0.8040371148838823,
+  "violation": false
+ },
+ "rust/image (148).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 25.32719531362462,
+  "hum": 0.840031201255476,
+  "violation": false
+ },
+ "gls/image (102).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 31.24728812353683,
+  "hum": 0.9485739962256894,
+  "violation": false
+ },
+ "rust/image (117).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 30.51682985853434,
+  "hum": 0.9202765749925641,
+  "violation": false
+ },
+ "gls/image (592).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.25228313823345,
+  "hum": 0.7807445992282075,
+  "violation": false
+ },
+ "nclb/image (728).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 27.62999478574025,
+  "hum": 0.5942104757673256,
+  "violation": true
+ },
+ "healthy/image (960).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 28.48295981430958,
+  "hum": 0.7989156535769627,
+  "violation": false
+ },
+ "rust/image (1000).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 26.681392919408342,
+  "hum": 0.555974777691293,
+  "violation": true
+ },
+ "rust/image (696).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 27.293531043874744,
+  "hum": 0.6828557860205252,
+  "violation": false
+ },
+ "healthy/image (1133).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 27.181553033312873,
+  "hum": 0.7213222041100726,
+  "violation": true
+ },
+ "gls/image (480).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 24.00636873125445,
+  "hum": 0.5593117925929012,
+  "violation": false
+ },
+ "nclb/image (20).jpg": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 26.063225487727514,
+  "hum": 0.8857883796849064,
+  "violation": false
+ },
+ "rust/image (703).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 31.55232940045485,
+  "hum": 0.8444256417229796,
+  "violation": true
+ },
+ "rust/image (722).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 28.418269396755278,
+  "hum": 0.7436298447748555,
+  "violation": true
+ },
+ "healthy/image (485).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 32.289089390339534,
+  "hum": 0.919719365205788,
+  "violation": false
+ },
+ "healthy/image (1089).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 33.84040251865246,
+  "hum": 0.6382740386916421,
+  "violation": false
+ },
+ "healthy/image (939).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 28.53623435990612,
+  "hum": 0.6745116874978977,
+  "violation": true
+ },
+ "healthy/image (200).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 24.845986329401406,
+  "hum": 0.8482281584003758,
+  "violation": false
+ },
+ "rust/image (1165).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 32.872348997750436,
+  "hum": 0.8355024453825709,
+  "violation": false
+ },
+ "gls/image (518).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 25.127338188213372,
+  "hum": 0.6029175568979986,
+  "violation": true
+ },
+ "healthy/image (20).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 28.04620741786692,
+  "hum": 0.8287882116200966,
+  "violation": false
+ },
+ "rust/image (95).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 24.812454098744617,
+  "hum": 0.7487800898188177,
+  "violation": false
+ },
+ "gls/image (380).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 30.599827797313633,
+  "hum": 0.8035930377003786,
+  "violation": false
+ },
+ "rust/image (1075).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 27.302080894707988,
+  "hum": 0.5644819253824302,
+  "violation": false
+ },
+ "gls/image (610).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 30.93024893420996,
+  "hum": 0.9399869127618896,
+  "violation": false
+ },
+ "gls/image (296).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 28.682883401892532,
+  "hum": 0.8726478771232118,
+  "violation": false
+ },
+ "rust/image (1122).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 31.3075257667981,
+  "hum": 0.9289084292177479,
+  "violation": false
+ },
+ "healthy/image (90).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 25.797452242211634,
+  "hum": 0.6993069670482815,
+  "violation": false
+ },
+ "rust/image (583).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 33.44266986515514,
+  "hum": 0.5542027426359388,
+  "violation": false
+ },
+ "healthy/image (222).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 28.71419839263954,
+  "hum": 0.7670545420731235,
+  "violation": true
+ },
+ "healthy/image (834).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 30.295650519447616,
+  "hum": 0.6397945912110051,
+  "violation": false
+ },
+ "rust/image (258).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 30.506797718861712,
+  "hum": 0.615406617650508,
+  "violation": false
+ },
+ "healthy/image (172).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 33.80057554237299,
+  "hum": 0.5995276370707898,
+  "violation": false
+ },
+ "rust/image (601).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 33.51811023885912,
+  "hum": 0.592627188076305,
+  "violation": true
+ },
+ "rust/image (461).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 26.7848131201707,
+  "hum": 0.6341374381691041,
+  "violation": false
+ },
+ "healthy/image (863).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 27.40670531433754,
+  "hum": 0.6948743626187697,
+  "violation": false
+ },
+ "nclb/image (769).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 33.30157153250869,
+  "hum": 0.6786229446236274,
+  "violation": true
+ },
+ "gls/image (150).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 32.07420490465193,
+  "hum": 0.918333318290036,
+  "violation": false
+ },
+ "gls/image (541).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 31.668179730340288,
+  "hum": 0.8203863627020254,
+  "violation": false
+ },
+ "gls/image (837).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 28.487742192327023,
+  "hum": 0.5676338222149913,
+  "violation": false
+ },
+ "healthy/image (913).jpg": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 31.360508903945366,
+  "hum": 0.7450743648493563,
+  "violation": false
+ },
+ "rust/image (828).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 25.589413082014087,
+  "hum": 0.847793282652881,
+  "violation": true
+ },
+ "nclb/image (148).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 25.875440128327725,
+  "hum": 0.7656843209182282,
+  "violation": false
+ },
+ "healthy/image (258).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 33.813851387043634,
+  "hum": 0.9124856467207112,
+  "violation": false
+ },
+ "nclb/image (178).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 24.73343935090743,
+  "hum": 0.7514887092078664,
+  "violation": false
+ },
+ "gls/image (953).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 33.54954376521663,
+  "hum": 0.6257750729997866,
+  "violation": false
+ },
+ "nclb/image (395).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 24.44449829543834,
+  "hum": 0.8429468707666559,
+  "violation": false
+ },
+ "rust/image (542).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 32.643741461068586,
+  "hum": 0.8992151145442642,
+  "violation": false
+ },
+ "healthy/image (201).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 30.196662102156868,
+  "hum": 0.5678455886780264,
+  "violation": true
+ },
+ "nclb/image (923).jpg": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 32.319271649878864,
+  "hum": 0.6892871416162605,
+  "violation": true
+ },
+ "nclb/image (804).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 33.79432612761239,
+  "hum": 0.5975266303568298,
+  "violation": false
+ },
+ "rust/image (1173).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 31.885909048076773,
+  "hum": 0.5501798104297022,
+  "violation": false
+ },
+ "gls/image (786).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 32.72988240274469,
+  "hum": 0.8015461908649952,
+  "violation": false
+ },
+ "rust/image (885).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 27.256938652810764,
+  "hum": 0.8577549668863917,
+  "violation": false
+ },
+ "nclb/image (32).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 27.508310510822096,
+  "hum": 0.7773706884220204,
+  "violation": true
+ },
+ "rust/image (1045).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 25.027792030272746,
+  "hum": 0.6532433043225502,
+  "violation": true
+ },
+ "rust/image (617).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 31.669453798320948,
+  "hum": 0.5511073903055652,
+  "violation": false
+ },
+ "nclb/image (301).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 27.520143844861746,
+  "hum": 0.7748594526460506,
+  "violation": false
+ },
+ "healthy/image (55).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 30.23776789313724,
+  "hum": 0.8293849763502221,
+  "violation": false
+ },
+ "nclb/image (925).JPG": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 27.588507854446974,
+  "hum": 0.8152048970214206,
+  "violation": false
+ },
+ "rust/image (1125).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 27.621887491837846,
+  "hum": 0.8452033910753358,
+  "violation": false
+ },
+ "rust/image (345).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 30.253086205978498,
+  "hum": 0.6944479772917755,
+  "violation": false
+ },
+ "rust/image (1027).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 25.673539093955064,
+  "hum": 0.6600468306534539,
+  "violation": false
+ },
+ "gls/image (351).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 25.246684257269976,
+  "hum": 0.8783365507257853,
+  "violation": false
+ },
+ "nclb/image (991).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 31.604302437705563,
+  "hum": 0.6698041789230571,
+  "violation": false
+ },
+ "nclb/image (951).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 30.94203703128499,
+  "hum": 0.6850614235515495,
+  "violation": false
+ },
+ "nclb/image (269).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 24.236838812682365,
+  "hum": 0.7055794798620962,
+  "violation": false
+ },
+ "gls/image (740).jpg": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 33.722590264516036,
+  "hum": 0.8660837748124386,
+  "violation": true
+ },
+ "rust/image (957).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 25.579063860580423,
+  "hum": 0.8266333649322322,
+  "violation": true
+ },
+ "healthy/image (242).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 33.552844751718496,
+  "hum": 0.7143011479869366,
+  "violation": false
+ },
+ "rust/image (188).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 28.18370143809927,
+  "hum": 0.9365654213457206,
+  "violation": false
+ },
+ "rust/image (860).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 30.97335551215544,
+  "hum": 0.6703430991468182,
+  "violation": false
+ },
+ "rust/image (753).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 25.45736214033369,
+  "hum": 0.8661801692580113,
+  "violation": true
+ },
+ "healthy/image (1100).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 32.78606925319645,
+  "hum": 0.890707326236839,
+  "violation": false
+ },
+ "gls/image (433).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 30.751564968786607,
+  "hum": 0.6037384777614785,
+  "violation": true
+ },
+ "healthy/image (223).jpg": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 26.34565998791758,
+  "hum": 0.568527820466947,
+  "violation": false
+ },
+ "nclb/image (727).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 28.220912757134887,
+  "hum": 0.7252754685268046,
+  "violation": false
+ },
+ "nclb/image (965).JPG": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 24.997625104620635,
+  "hum": 0.6240544491755264,
+  "violation": true
+ },
+ "healthy/image (1023).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 26.49509742749521,
+  "hum": 0.6003145421415915,
+  "violation": false
+ },
+ "healthy/image (328).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 33.01660935213787,
+  "hum": 0.8883967632005214,
+  "violation": false
+ },
+ "healthy/image (587).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 32.66290672629112,
+  "hum": 0.8457988165753174,
+  "violation": false
+ },
+ "healthy/image (1147).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 26.915488058089345,
+  "hum": 0.9449485990096332,
+  "violation": false
+ },
+ "gls/image (594).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.054802067813213,
+  "hum": 0.7696428784097853,
+  "violation": true
+ },
+ "nclb/image (874).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 27.025037659610582,
+  "hum": 0.753156008956516,
+  "violation": false
+ },
+ "healthy/image (145).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 24.660536807473502,
+  "hum": 0.5606279573456895,
+  "violation": false
+ },
+ "healthy/image (141).jpg": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 26.86222636073866,
+  "hum": 0.9496216245495519,
+  "violation": false
+ },
+ "gls/image (377).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 25.731940195153776,
+  "hum": 0.753565873031987,
+  "violation": true
+ },
+ "rust/image (928).JPG": {
+  "cls": "rust",
+  "stage": "VT",
+  "temp_c": 26.08694276071388,
+  "hum": 0.8729161699209536,
+  "violation": false
+ },
+ "healthy/image (707).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 32.32167454884353,
+  "hum": 0.6372248113481286,
+  "violation": false
+ },
+ "nclb/image (911).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 30.94358406189337,
+  "hum": 0.6272575329420362,
+  "violation": true
+ },
+ "rust/image (729).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 25.93926536799338,
+  "hum": 0.8880750509963964,
+  "violation": false
+ },
+ "nclb/image (745).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 24.038073521112835,
+  "hum": 0.6254946851612861,
+  "violation": true
+ },
+ "gls/image (832).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 28.64773429286137,
+  "hum": 0.6740480081213811,
+  "violation": false
+ },
+ "gls/image (255).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 27.860125799486298,
+  "hum": 0.9402798410945021,
+  "violation": true
+ },
+ "rust/image (92).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 25.957951088020828,
+  "hum": 0.8851969622979468,
+  "violation": false
+ },
+ "healthy/image (624).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 26.82324771516683,
+  "hum": 0.6937511552745801,
+  "violation": false
+ },
+ "gls/image (161).jpg": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 31.968965544714425,
+  "hum": 0.7740697995069902,
+  "violation": true
+ },
+ "rust/image (606).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 26.358176685207685,
+  "hum": 0.8221131595357976,
+  "violation": false
+ },
+ "rust/image (208).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 27.37071738104074,
+  "hum": 0.8337766242116975,
+  "violation": false
+ },
+ "nclb/image (402).JPG": {
+  "cls": "nclb",
+  "stage": "VT",
+  "temp_c": 26.703612804799587,
+  "hum": 0.6273112655479574,
+  "violation": false
+ },
+ "healthy/image (1125).jpg": {
+  "cls": "healthy",
+  "stage": "V4",
+  "temp_c": 30.875820089844737,
+  "hum": 0.8668630114659197,
+  "violation": true
+ },
+ "rust/image (313).JPG": {
+  "cls": "rust",
+  "stage": "V7",
+  "temp_c": 26.490220838256086,
+  "hum": 0.944958767393412,
+  "violation": false
+ },
+ "healthy/image (1150).jpg": {
+  "cls": "healthy",
+  "stage": "V5",
+  "temp_c": 30.445490438071378,
+  "hum": 0.6478007438643318,
+  "violation": false
+ },
+ "gls/image (675).JPG": {
+  "cls": "gls",
+  "stage": "V6",
+  "temp_c": 27.879110159923812,
+  "hum": 0.7761955816056455,
+  "violation": false
+ },
+ "rust/image (312).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 24.07478777966967,
+  "hum": 0.8227203770967184,
+  "violation": false
+ },
+ "nclb/image (995).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 24.108982696907717,
+  "hum": 0.8768046534531182,
+  "violation": false
+ },
+ "gls/image (111).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 32.541506602529225,
+  "hum": 0.7905971853859892,
+  "violation": true
+ },
+ "gls/image (959).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 30.773037204457463,
+  "hum": 0.8232824544912518,
+  "violation": false
+ },
+ "nclb/image (580).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 26.839065727797724,
+  "hum": 0.8086726778815354,
+  "violation": false
+ },
+ "healthy/image (45).jpg": {
+  "cls": "healthy",
+  "stage": "V7",
+  "temp_c": 24.27086021750672,
+  "hum": 0.7086015386898789,
+  "violation": false
+ },
+ "nclb/image (518).JPG": {
+  "cls": "nclb",
+  "stage": "R1",
+  "temp_c": 28.637117842885328,
+  "hum": 0.6111326340529643,
+  "violation": false
+ },
+ "nclb/image (759).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 26.92364077406472,
+  "hum": 0.6339702039971898,
+  "violation": false
+ },
+ "nclb/image (165).jpg": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 27.359259585261032,
+  "hum": 0.808875014726064,
+  "violation": false
+ },
+ "nclb/image (691).JPG": {
+  "cls": "nclb",
+  "stage": "V5",
+  "temp_c": 32.027077696988826,
+  "hum": 0.5592279813957312,
+  "violation": true
+ },
+ "healthy/image (1054).jpg": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 25.548361378159562,
+  "hum": 0.9362679027586066,
+  "violation": true
+ },
+ "healthy/image (997).jpg": {
+  "cls": "healthy",
+  "stage": "V6",
+  "temp_c": 24.417820781784254,
+  "hum": 0.557136938902125,
+  "violation": false
+ },
+ "gls/image (378).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 30.751249476020234,
+  "hum": 0.7195228890562684,
+  "violation": false
+ },
+ "nclb/image (44).JPG": {
+  "cls": "nclb",
+  "stage": "V6",
+  "temp_c": 32.46630831898476,
+  "hum": 0.7442770028895055,
+  "violation": false
+ },
+ "nclb/image (87).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 26.129294272071242,
+  "hum": 0.7943337278357202,
+  "violation": false
+ },
+ "gls/image (6).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 32.50560013374615,
+  "hum": 0.6631399428123738,
+  "violation": false
+ },
+ "rust/image (1143).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 33.98504297856897,
+  "hum": 0.6423369258846494,
+  "violation": false
+ },
+ "gls/image (275).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 28.589833159149585,
+  "hum": 0.7184002611737471,
+  "violation": true
+ },
+ "rust/image (1128).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 33.95735634956719,
+  "hum": 0.7975184909350425,
+  "violation": true
+ },
+ "gls/image (611).JPG": {
+  "cls": "gls",
+  "stage": "R1",
+  "temp_c": 24.179589406697136,
+  "hum": 0.8891372121588103,
+  "violation": false
+ },
+ "nclb/image (699).JPG": {
+  "cls": "nclb",
+  "stage": "V4",
+  "temp_c": 31.099432344471968,
+  "hum": 0.7403154420230073,
+  "violation": false
+ },
+ "gls/image (230).JPG": {
+  "cls": "gls",
+  "stage": "V5",
+  "temp_c": 27.950393995414192,
+  "hum": 0.6290528578023372,
+  "violation": true
+ },
+ "rust/image (504).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 26.635462237345486,
+  "hum": 0.6197967768096317,
+  "violation": true
+ },
+ "healthy/image (488).jpg": {
+  "cls": "healthy",
+  "stage": "VT",
+  "temp_c": 32.50374321803883,
+  "hum": 0.9392902699235338,
+  "violation": false
+ },
+ "nclb/image (575).JPG": {
+  "cls": "gls",
+  "stage": "V7",
+  "temp_c": 32.82003310653011,
+  "hum": 0.6503459229828922,
+  "violation": false
+ },
+ "rust/image (298).JPG": {
+  "cls": "rust",
+  "stage": "V5",
+  "temp_c": 25.919449541130692,
+  "hum": 0.6298460151017201,
+  "violation": false
+ },
+ "rust/image (323).JPG": {
+  "cls": "rust",
+  "stage": "V6",
+  "temp_c": 30.943285953991403,
+  "hum": 0.7793047203093972,
+  "violation": false
+ },
+ "healthy/image (112).jpg": {
+  "cls": "healthy",
+  "stage": "R1",
+  "temp_c": 28.17477187079938,
+  "hum": 0.7090679481881564,
+  "violation": false
+ },
+ "rust/image (1163).JPG": {
+  "cls": "gls",
+  "stage": "V4",
+  "temp_c": 26.168907385141928,
+  "hum": 0.6287915793012158,
+  "violation": false
+ },
+ "rust/image (445).JPG": {
+  "cls": "rust",
+  "stage": "V4",
+  "temp_c": 28.870741265103444,
+  "hum": 0.5706988752132326,
+  "violation": true
+ },
+ "gls/image (356).JPG": {
+  "cls": "gls",
+  "stage": "VT",
+  "temp_c": 25.30718129082954,
+  "hum": 0.8040624473131252,
+  "violation": false
+ }
+}
