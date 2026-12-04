@@ -1,0 +1,29 @@
+{
+  "title": "Metacognitive Doubt-Driven Reasoning (MDDR) benchmark pipeline for crop disease diagnosis",
+  "description": "Metacognitive Doubt-Driven Reasoning (MDDR) for trustworthy crop disease diagnosis: triadic uncertainty decomposition with agronomic grounding. v1.1 fixes the cross-class near-duplicate merge and regenerates all results on corrected labels.",
+  "creators": [
+    {
+      "name": "Wang, Huandong",
+      "affiliation": "College of Science and Information Science, Qingdao Agricultural University"
+    },
+    {
+      "name": "Song, Caixia",
+      "affiliation": "College of Science and Information Science, Qingdao Agricultural University"
+    },
+    {
+      "name": "Ye, Runchang",
+      "affiliation": "College of Science and Information Science, Qingdao Agricultural University"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "agricultural AI",
+    "uncertainty quantification",
+    "out-of-distribution detection",
+    "plant disease diagnosis",
+    "decision support",
+    "deep ensemble"
+  ],
+  "access_right": "open",
+  "upload_type": "software"
+}

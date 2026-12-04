@@ -1,0 +1,9 @@
+cache/
+pylibs/
+pip_tmp/
+wheels/
+__pycache__/
+*.npy
+*.pt
+*.pth
+figures_tiff/
